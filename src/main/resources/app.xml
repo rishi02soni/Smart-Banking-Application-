@@ -1,0 +1,28 @@
+<!--<?xml version="1.0" encoding="UTF-8"?>-->
+<!--<beans xmlns="http://www.springframework.org/schema/beans"-->
+<!--	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"-->
+<!--	xsi:schemaLocation="http://www.springframework.org/schema/beans-->
+<!--		https://www.springframework.org/schema/beans/spring-beans.xsd">-->
+<!--	<bean id="accountRepository"-->
+<!--		  class="in.strikes.repository.InMemoryAccountRepository" />-->
+
+<!--	<bean id="notificationService"-->
+<!--		  class="in.strikes.notification.ConsoleNotificationService" />-->
+
+<!--	<bean id="bankingService"-->
+<!--		  class="in.strikes.service.BankService">-->
+
+<!--		<constructor-arg ref="accountRepository" />-->
+<!--		<constructor-arg ref="notificationService" />-->
+
+<!--	</bean>-->
+
+<!--	<bean id="bankingConsole"-->
+<!--		  class="in.strikes.ui.BankingConsole">-->
+
+<!--		<constructor-arg ref="bankingService" />-->
+
+<!--	</bean>-->
+
+<!--</beans>-->
+
