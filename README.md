@@ -1,3 +1,1 @@
-# Smart-Banking-Application-
- 
- 
+# Smart-Banking-Application
